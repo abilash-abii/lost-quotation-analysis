@@ -10,7 +10,7 @@
   Dashboard below is a SYNTHETIC RECONSTRUCTION (fake data) that mirrors the real
   ERPNext Insights layout. No company data is shown. Rebuild via scripts/render_dashboard.py
 -->
-![Lost Quotation Dashboard](assets/lost_quotation_dashboard.png)
+![Lost Quotation Dashboard](assets/lost_quotation_dashboard.jpg)
 
 > ⚠️ **Data note:** the dashboard above is a **synthetic reconstruction** that mirrors the real ERPNext Insights report's layout and metric structure. It uses generated data — **no Banaraswala Wire Mesh customer names, staff or financials are shown.** Regenerate it with [`scripts/render_dashboard.py`](scripts/render_dashboard.py).
 
